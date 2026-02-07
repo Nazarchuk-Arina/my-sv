@@ -21,7 +21,7 @@
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: #292929;
-  margin-bottom: 40px;
+  margin-bottom: 10px;
   white-space: nowrap;
 }
 
@@ -91,20 +91,20 @@
 
 .project-name-btn-container {
   display: flex;
-  flex-direction: column;
+  flex-direction:column;
   width: 100%;
 }
 
 .project_name {
   font-family: 'Poppins', sans-serif;
   font-weight: 500;
-  font-size: 32px;
+  font-size: 28px;
   line-height: 125%;
   letter-spacing: 0.02em;
   text-transform: uppercase;
   color: #292929;
   margin-bottom: 16px;
-  max-width: 320px;
+  /* max-width: 320px; */
 }
 
 .project-btn {
@@ -152,6 +152,44 @@
   height: 184px;
 }
 
+.role {
+  max-width: screen;
+  padding: 24px 28px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 15px;
+  color: #e6e6e6;
+  margin-bottom: 20px;
+}
+
+.role h2 {
+  margin-bottom: 16px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.role h4 {
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+  margin: 10px 0;
+  padding-left: 18px;
+  line-height: 1.5;
+  color: #cfcfcf;
+  font-weight: normal;
+  font-size: 15px;
+}
+
+.role h4::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #18c77a;
+  font-size: 21px;
+  line-height: 1.2;
+}
+
+
 @media screen and (min-width: 768px) {
   .my-projects {
     padding-top: 124px;
@@ -161,9 +199,14 @@
     font-size: 108px;
     line-height: 115%;
     letter-spacing: 0.02em;
-    margin-bottom: 60px;
+    margin-bottom: 30px;
   }
-
+  .role {
+    margin-bottom: 40px;
+  }
+  .role h4 {
+    font-size: 16px;
+  }
   .my-projects-list-js {
     gap: 60px;
     margin-bottom: 60px;
@@ -204,8 +247,13 @@
   }
 
   .my-projects_title {
-    margin-bottom: 80px;
+    margin-bottom: 30px;
   }
+
+  .role h4 {
+    font-size: 17px;
+  }
+
 
   .my-projects-list-js {
     gap: 80px;
